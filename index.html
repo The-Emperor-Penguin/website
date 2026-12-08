@@ -5,34 +5,20 @@
 <!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
 <html>
 	<head>
-		<meta charset="utf-8" />
-		<title>Josiah Snyder</title>
-		<meta name="description" content="" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@100;200;300;400;500;600;700&display=swap"
-			rel="stylesheet"
-		/>
-		<link rel="stylesheet" href="index.css" />
+		<link href="index.css" rel="stylesheet" />
 	</head>
-	<header>
-		<p>Please use a desktop to view this webpage.</p>
-	</header>
-	<body class="kantumruy-pro-font" style="margin-left: 2rem; margin-right: 2rem; margin-bottom: 2rem;">
-		<script src="" async defer></script>
-		<div style="justify-content: center; align-items: center; display: flex">
-			<h1 class="font-bold">Josiah Snyder</h1>
+	<body class="bg-sky-300 dark:bg-sky-800 lg:max-w-6xl justify-self-center-safe">
+		<div>
+			<h1 class="font-bold text-8xl/20 m-10 text-center">Josiah Snyder</h1>
 		</div>
-		<div style="display: flex; justify-content: center">
-			<a href="#aboutme">About Me</a>
-			<a href="#skills">Skills</a>
-			<a href="#projects">Projects</a>
+		<div class="text-center text-xl mb-5 text-black">
+			<a class="underline" href="#aboutme">About Me</a>
+			<a class="underline" href="#skills">Skills</a>
+			<a class="underline" href="#projects">Projects</a>
 		</div>
-		<div id="aboutme" style="display: grid">
-			<h2>About Me</h2>
-			<div class="AboutMeParagraph">
+		<div id="aboutme">
+			<h2 class="text-3xl/12 text-center font-semibold">About Me</h2>
+			<div class="text-center text-base/8">
 				<p>
 					I am a Computer Science student at the University of North Texas,
 					currently based in Fort Worth. My academic journey has been defined by
@@ -40,22 +26,22 @@
 					since my first semester. I am passionate about building impactful
 					technology and enjoy spending my free time exploring everything from
 					systems programming to sci-fi literature. I'm always looking for the
-					next challenge that piques my interest. I am currently looking for an internship, let's connect!<a href="mailto://josiah@josiahsnyder.com">josiah@josiahsnyder.com</a>
+					next challenge that piques my interest. I am currently looking for an internship, let's connect! <a class="inline underline visited:text-gray-800" href="mailto://josiah@josiahsnyder.com">josiah@josiahsnyder.com</a>
 				</p>
 			</div>
 		</div>
-		<div id="skills" class="skillstop" style="display: grid; justify-content: center; margin: 0rem">
-			<h2>Skills</h2>
-			<div style="justify-items: center; justify-content: center; display: flex; flex-wrap: wrap;">
-				<div class="SkillBox">
-					<h3>C++</h3>
+		<div id="skills">
+			<h2 class="text-3xl/12 text-center font-semibold">Skills</h2>
+			<div class="flex flex-wrap text-center">
+				<div class="p-10 bg-slate-500 block rounded-[6rem] border border-gray-700 drop-shadow-2xl m-10">
+					<h3 class="text-xl font-bold mb-3">C++</h3>
 					<p>
 						I have written many projects in C++ and have about a year and a
 						half of experience with the language. One of the projects is the
 						course project mentioned below in the projects section.
 					</p>
 				</div>
-				<div class="SkillBox">
+				<div class="p-10 bg-slate-500 rounded-[6rem] border border-gray-700 drop-shadow-2xl m-10">
 					<h3>Python</h3>
 					<p>
 						I have about 5 years of Python experience and have written many
@@ -64,14 +50,14 @@
 						section.
 					</p>
 				</div>
-				<div class="SkillBox">
+				<div class="p-10 bg-slate-500 rounded-[6rem] border border-gray-700 drop-shadow-2xl m-10">
 					<h3>Caddy</h3>
 					<p>
 						I have used Caddy to host this website after installing and
 						configuring it for my web server.
 					</p>
 				</div>
-				<div class="SkillBox">
+				<div class="p-10 bg-slate-500 rounded-[6rem] border border-gray-700 drop-shadow-2xl m-10">
 					<h3>Linux</h3>
 					<p>
 						I have used linux for many things and have even ran it as a daily
@@ -80,7 +66,7 @@
 						systems within linux.
 					</p>
 				</div>
-				<div class="SkillBox">
+				<div class="p-10 bg-slate-500 rounded-[6rem] border border-gray-700 drop-shadow-2xl m-10">
 					<h3>GitHub</h3>
 					<p>
 						I have used Git and GitHub to manage many of my projects that
@@ -90,7 +76,7 @@
 						that anyone interested may see what we did.
 					</p>
 				</div>
-				<div class="SkillBox">
+				<div class="p-10 bg-slate-500 rounded-[6rem] border border-gray-700 drop-shadow-2xl m-10">
 					<h3>Pytorch</h3>
 					<p>
 						I have used this for one project, which was the IoT Malware
@@ -101,12 +87,12 @@
 				</div>
 			</div>
 		</div>
-		<div class="projects" id="projects" style="display: grid">
-			<h2>Projects</h2>
-			<div style="display: flex">
+		<div id="projects" >
+			<h2 class="text-3xl/12 text-center font-semibold">Projects</h2>
+			<div>
 				<div>
-					<div style="display: grid" class="ProjectDisc">
-						<h3 style="justify-self: center">Iot Malware Detection Review</h3>
+					<div>
+						<h3 class="text-2xl/8 text-center">Iot Malware Detection Review</h3>
 						<div>
 							<img
 								src="IMG7140408814687546397.AVIF"
@@ -133,8 +119,8 @@
 							</p>
 						</div>
 					</div>
-					<div style="display: grid" class="ProjectDisc">
-						<h3 style="justify-self: center">Course Project</h3>
+					<div>
+						<h3>Course Project</h3>
 						<p>
 							This project was designed to help me understand how graphs could
 							be used in a real scenario. The scenario was to design 3
