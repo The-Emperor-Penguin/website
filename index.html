@@ -4,147 +4,177 @@
 <!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
 <!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
 <html>
-	<head>
-		<link href="index.css" rel="stylesheet" />
-    <title>Josiah Snyder</title>
-	</head>
-	<body class="bg-sky-300 dark:bg-slate-600 lg:max-w-6xl mx-auto">
-		<div>
-			<h1 class="font-bold text-8xl/20 m-10 text-center">Josiah Snyder</h1>
+
+<head>
+	<link href="index.css" rel="stylesheet" />
+	<title>Josiah Snyder</title>
+</head>
+
+<body class="bg-sky-300 dark:bg-slate-600 lg:max-w-6xl mx-auto">
+	<div>
+		<h1 class="font-bold text-8xl/20 m-10 text-center">Josiah Snyder</h1>
+	</div>
+	<div class="text-center text-xl mb-5 text-black">
+		<a class="underline text-teal-600" href="#aboutme">About Me</a>
+		<a class="underline text-teal-600" href="#skills">Skills</a>
+		<a class="underline text-teal-600" href="#projects">Projects</a>
+	</div>
+	<div id="aboutme">
+		<h2 class="text-3xl/12 text-center font-semibold">About Me</h2>
+		<div class="text-center text-base/8">
+			<p>
+				I am a Computer Science student at the University of North Texas,
+				currently based in Fort Worth. My academic journey has been defined by
+				a commitment to excellence, maintaining a spot on the President's List
+				since my first semester. I am passionate about building impactful
+				technology and enjoy spending my free time exploring everything from
+				systems programming to sci-fi literature. I'm always looking for the
+				next challenge that piques my interest.
+				I am currently looking for an job after graduation, let's connect! <a
+					class="inline underline text-teal-600 visited:text-teal-700"
+					href="mailto://josiah@josiahsnyder.com" rel="noreferrer">josiah@josiahsnyder.com</a>
+			</p>
 		</div>
-		<div class="text-center text-xl mb-5 text-black">
-			<a class="underline text-teal-600" href="#aboutme">About Me</a>
-			<a class="underline text-teal-600" href="#skills">Skills</a>
-			<a class="underline text-teal-600" href="#projects">Projects</a>
-		</div>
-		<div id="aboutme">
-			<h2 class="text-3xl/12 text-center font-semibold">About Me</h2>
-			<div class="text-center text-base/8">
+	</div>
+	<div id="skills">
+		<h2 class="text-3xl/12 text-center font-semibold">Skills</h2>
+		<div class="flex flex-wrap justify-center text-center">
+			<div
+				class="p-10 max-w-md bg-teal-600 block rounded-[6rem] border border-gray-700 drop-shadow-2xl drop-shadow-slate-900 m-10">
+				<h3 class="text-xl font-bold mb-3">C++</h3>
 				<p>
-					I am a Computer Science student at the University of North Texas,
-					currently based in Fort Worth. My academic journey has been defined by
-					a commitment to excellence, maintaining a spot on the President's List
-					since my first semester. I am passionate about building impactful
-					technology and enjoy spending my free time exploring everything from
-					systems programming to sci-fi literature. I'm always looking for the
-					next challenge that piques my interest. 
-          I am currently looking for an job after graduation, let's connect! <a class="inline underline text-teal-600 visited:text-teal-700" href="mailto://josiah@josiahsnyder.com">josiah@josiahsnyder.com</a>
+					I have written many projects in C++ and have about a year and a
+					half of experience with the language. One of the projects is the
+					course project mentioned below in the projects section.
+				</p>
+			</div>
+			<div
+				class="p-10 max-w-md bg-teal-600 rounded-[6rem] border border-gray-700 drop-shadow-2xl drop-shadow-slate-900 m-10">
+				<h3 class="text-xl font-bold mb-3">Python</h3>
+				<p>
+					I have about 5 years of Python experience and have written many
+					projects with it. One of the most recent projects is the IoT
+					Malware Detection project, which is mentioned below in the project
+					section.
+				</p>
+			</div>
+			<div
+				class="p-10 max-w-md bg-teal-600 rounded-[6rem] border border-gray-700 drop-shadow-2xl drop-shadow-slate-900 m-10">
+				<h3 class="text-xl font-bold mb-3">Caddy</h3>
+				<p class="">
+					I have used Caddy in my adjuster express project. We have it help combine our frontend and backend
+					for
+					development so we do not face any CORS issues while testing. We will soon have our backend server
+					our frontend
+					app so that the CORS issue is eliminated, but we will still keep caddy as it will ensure our app is
+					using TLS.
+				</p>
+			</div>
+			<div
+				class="p-10 max-w-md bg-teal-600 rounded-[6rem] border border-gray-700 drop-shadow-2xl drop-shadow-slate-900 m-10">
+				<h3 class="text-xl font-bold mb-3">Linux</h3>
+				<p>
+					I have used linux for many things and have even ran it as a daily
+					driver for more than 5 years. As such I have had to troubleshoot
+					many things in linux and have discovered how to configure many
+					systems within linux.
+				</p>
+			</div>
+			<div
+				class="p-10 max-w-md bg-teal-600 rounded-[6rem] border border-gray-700 drop-shadow-2xl drop-shadow-slate-900 m-10">
+				<h3 class="text-xl font-bold mb-3">Rust</h3>
+				<p>
+					I have written a few of my projects in rust, and as such have developed a good grasp on how to
+					program in it.
+					For instance my rust-db project was written in rust, and it really helped me learn how to handle IO
+					and
+					strings in the rust language.
+				</p>
+			</div>
+			<div
+				class="p-10 max-w-md bg-teal-600 rounded-[6rem] border border-gray-700 drop-shadow-2xl drop-shadow-slate-900 m-10">
+				<h3 class="text-xl font-bold mb-3">Pytorch</h3>
+				<p>
+					I have used this for one project, which was the IoT Malware
+					Detection Survey, as we had to create ML models for that. I had to
+					create a CNN that would take statistical data from a graph to
+					determine if a program was malware.
 				</p>
 			</div>
 		</div>
-		<div id="skills">
-			<h2 class="text-3xl/12 text-center font-semibold">Skills</h2>
-			<div class="flex flex-wrap justify-center text-center">
-				<div class="p-10 max-w-md bg-teal-600 block rounded-[6rem] border border-gray-700 drop-shadow-2xl drop-shadow-slate-900 m-10">
-					<h3 class="text-xl font-bold mb-3">C++</h3>
-					<p>
-						I have written many projects in C++ and have about a year and a
-						half of experience with the language. One of the projects is the
-						course project mentioned below in the projects section.
-					</p>
-				</div>
-				<div class="p-10 max-w-md bg-teal-600 rounded-[6rem] border border-gray-700 drop-shadow-2xl drop-shadow-slate-900 m-10">
-					<h3 class="text-xl font-bold mb-3">Python</h3>
-					<p>
-						I have about 5 years of Python experience and have written many
-						projects with it. One of the most recent projects is the IoT
-						Malware Detection project, which is mentioned below in the project
-						section.
-					</p>
-				</div>
-				<div class="p-10 max-w-md bg-teal-600 rounded-[6rem] border border-gray-700 drop-shadow-2xl drop-shadow-slate-900 m-10">
-					<h3 class="text-xl font-bold mb-3">Caddy</h3>
-					<p class="">
-						I have used Caddy in my adjuster express project.
-					</p>
-				</div>
-				<div class="p-10 max-w-md bg-teal-600 rounded-[6rem] border border-gray-700 drop-shadow-2xl drop-shadow-slate-900 m-10">
-					<h3 class="text-xl font-bold mb-3">Linux</h3>
-					<p>
-						I have used linux for many things and have even ran it as a daily
-						driver for more than 5 years. As such I have had to troubleshoot
-						many things in linux and have discovered how to configure many
-						systems within linux.
-					</p>
-				</div>
-				<div class="p-10 max-w-md bg-teal-600 rounded-[6rem] border border-gray-700 drop-shadow-2xl drop-shadow-slate-900 m-10">
-					<h3 class="text-xl font-bold mb-3">GitHub</h3>
-					<p>
-						I have used Git and GitHub to manage many of my projects that
-						might require significant time to work on, or that need input from
-						other people. The IoT Malware Detection Survey project below used
-						GitHub to help organize all the code we wrote for the paper so
-						that anyone interested may see what we did.
-					</p>
-				</div>
-				<div class="p-10 max-w-md bg-teal-600 rounded-[6rem] border border-gray-700 drop-shadow-2xl drop-shadow-slate-900 m-10">
-					<h3 class="text-xl font-bold mb-3">Pytorch</h3>
-					<p>
-						I have used this for one project, which was the IoT Malware
-						Detection Survey, as we had to create ML models for that. I had to
-						create a CNN that would take statistical data from a graph to
-						determine if a program was malware.
-					</p>
-				</div>
-			</div>
-		</div>
-		<div id="projects" >
-			<h2 class="text-3xl/12 text-center font-semibold">Projects</h2>
+	</div>
+	<div id="projects">
+		<h2 class="text-3xl/12 text-center font-semibold">Projects</h2>
+		<div>
 			<div>
 				<div>
-					<div>
-            <!-- I do not know why but you must set this header's text to black in order to read it-->
-						<h3 class="text-2xl/8 text-center mb-6 text-black">Iot Malware Detection Review</h3>
-						<div class="grid grid-cols-2">
-							<img
-                class="max-w-lg drop-shadow-slate-900 rounded-4xl"
-								src="IMG7140408814687546397.AVIF"
-								alt="Me (left) standing with scrappy (middle) and my research partner Vikrium (right)."
-								size="auto"
-								loading="lazy"
-							/>
-							<p class="inline">
-								This project was to find out the problems that currently exist
-								while trying to replicate Artificial Intelligence research. For
-								this, we replicated some research papers about IoT malware
-								detection and discovered issues that were in the papers. Some
-								did not have an available dataset and therefore could not be
-								properly replicated. The research was conducted during the UNT
-								AI Summer Research Program in 2025. We have yet to finish
-								finalizing the paper, but we currently have a poster showing our
-								results. The poster was also presented at the UNT University
-								Research Day. The current version of the poster can be found <a
-                  class="underline text-teal-600 visited:text-teal-700"
-									type="application/pdf"
-									href="Poster.pdf"
-									target="_blank"
-									>here.</a
-								>
-							</p>
-						</div>
+					<!-- I do not know why but you must set this header's text to black in order to read it-->
+					<h3 class="text-2xl/8 text-center mb-6 text-black">Iot Malware Detection Review</h3>
+					<div class="mt-3 mb-16">
+						<h3 class="text-2xl/8 text-center">Insurance Adjuster</h3>
+						<p>
+							This project was designed to help insurance adjusters quickly spot issues with estimates and
+							to recommend why there might have been a discrepancy.
+							We worked with a client who had the idea to make the application. After eliciting the
+							project requirements from them we created a document to formally state their requirements.
+							After that we then created an engineering design document. Then finally we started working
+							on the application. We used FastAPI, with a react frontend, and a postgreSQL database. We
+							used claude as our AI model to handle any errors that could not be caught with simple math.
+							If you would like to learn more about UNT's CS capstone you can visit <a class="underline text-teal-600 visited:text-teal-700"
+								href="https://engineering.unt.edu/cse/undergraduate/capstone.html" rel="noreferrer" target="_blank">here</a>
+						</p>
 					</div>
 					<div class="mt-3 mb-16">
-						<h3 class="text-2xl/8 text-center">Course Project</h3>
+						<h3 class="text-2xl/8 text-center">Rust-DB</h3>
 						<p>
-							This project was designed to help me understand how graphs could
-							be used in a real scenario. The scenario was to design 3
-							algorithms that an airline or travel site might want. The first
-							algorithm was to find the path with at most a certain number of
-							connecting flights. The second algorithm was to find the path that
-							had the fewest connecting flights between two cities that also
-							included two other cities. The last algorithm was to find a city
-							that had the fewest connecting flights from three other cities. If
-							you would like to learn more about the project, you can visit the
-							GitHub <a
-                class="underline text-teal-600 visited:text-teal-700"
-								href="https://github.com/The-Emperor-Penguin/CourseProject"
-								target="_blank"
-								>here</a
-							>
+							This project was for my databases class to help me learn how a simple key-value database works.
+							The project uses a append only writing system to ensure that all operations are quickly stored to disk.
+							The project also specified that it must support expirations, hashes, lists, and handle transactions.
+							I was to also add unit tests and to ensure that there were no bugs in the system and that the project was properly documented.
+							It was also a requirement to set up some CI for the project to ensure that the unit tests ran or that it could properly build.
+							If you would like to see the GitHub for the project please visit <a class="underline text-teal-600 visited:text-teal-700"
+								href="https://github.com/The-Emperor-Penguin/rust-db" rel="noreferrer" target="_blank">here</a>
+						</p>
+					</div>
+					<div class="grid grid-cols-2">
+						<img class="max-w-lg drop-shadow-slate-900 rounded-4xl" src="IMG7140408814687546397.AVIF"
+							alt="Me (left) standing with scrappy (middle) and my research partner Vikrium (right)."
+							size="auto" loading="lazy" />
+						<p class="inline">
+							This project was to find out the problems that currently exist
+							while trying to replicate Artificial Intelligence research. For
+							this, we replicated some research papers about IoT malware
+							detection and discovered issues that were in the papers. Some
+							did not have an available dataset and therefore could not be
+							properly replicated. The research was conducted during the UNT
+							AI Summer Research Program in 2025. We have yet to finish
+							finalizing the paper, but we currently have a poster showing our
+							results. The poster was also presented at the UNT University
+							Research Day. The current version of the poster can be found <a
+								class="underline text-teal-600 visited:text-teal-700" type="application/pdf"
+								href="Poster.pdf" rel="noreferrer" target="_blank">here.</a>
 						</p>
 					</div>
 				</div>
+				<div class="mt-3 mb-16">
+					<h3 class="text-2xl/8 text-center">Course Project</h3>
+					<p>
+						This project was designed to help me understand how graphs could
+						be used in a real scenario. The scenario was to design 3
+						algorithms that an airline or travel site might want. The first
+						algorithm was to find the path with at most a certain number of
+						connecting flights. The second algorithm was to find the path that
+						had the fewest connecting flights between two cities that also
+						included two other cities. The last algorithm was to find a city
+						that had the fewest connecting flights from three other cities. If
+						you would like to learn more about the project, you can visit the
+						GitHub <a class="underline text-teal-600 visited:text-teal-700"
+							href="https://github.com/The-Emperor-Penguin/CourseProject" rel="noreferrer" target="_blank">here</a>
+					</p>
+				</div>
 			</div>
 		</div>
-	</body>
+	</div>
+</body>
+
 </html>
